@@ -5,7 +5,7 @@ import java.util.concurrent.BlockingQueue;
 
 public class BlockingQueueDemo {
 
-    static final int QUEUE_CAPACITY = 10;
+    static final int QUEUE_CAPACITY = 5;
     static BlockingQueue<Integer> taskQueue = new ArrayBlockingQueue<>(QUEUE_CAPACITY);
 
 
